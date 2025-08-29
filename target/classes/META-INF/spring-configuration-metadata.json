@@ -1,0 +1,49 @@
+{
+  "groups": [
+    {
+      "name": "app",
+      "type": "com.example.bfh.AppProperties",
+      "sourceType": "com.example.bfh.AppProperties"
+    },
+    {
+      "name": "app.candidate",
+      "type": "com.example.bfh.AppProperties$Candidate",
+      "sourceType": "com.example.bfh.AppProperties",
+      "sourceMethod": "public com.example.bfh.AppProperties.Candidate getCandidate() "
+    },
+    {
+      "name": "app.submit",
+      "type": "com.example.bfh.AppProperties$Submit",
+      "sourceType": "com.example.bfh.AppProperties",
+      "sourceMethod": "public com.example.bfh.AppProperties.Submit getSubmit() "
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.candidate.email",
+      "type": "java.lang.String",
+      "sourceType": "com.example.bfh.AppProperties$Candidate"
+    },
+    {
+      "name": "app.candidate.name",
+      "type": "java.lang.String",
+      "sourceType": "com.example.bfh.AppProperties$Candidate"
+    },
+    {
+      "name": "app.candidate.reg-no",
+      "type": "java.lang.String",
+      "sourceType": "com.example.bfh.AppProperties$Candidate"
+    },
+    {
+      "name": "app.final-sql",
+      "type": "java.lang.String",
+      "sourceType": "com.example.bfh.AppProperties"
+    },
+    {
+      "name": "app.submit.static-webhook",
+      "type": "java.lang.String",
+      "sourceType": "com.example.bfh.AppProperties$Submit"
+    }
+  ],
+  "hints": []
+}

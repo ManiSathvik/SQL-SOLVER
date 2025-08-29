@@ -1,0 +1,13 @@
+app:
+  candidate:
+    name: "John Doe"
+    regNo: "REG12347"
+    email: "john@example.com"
+  submit:
+    staticWebhook: "https://bfhldevapigw.healthrx.co.in/hiring/testWebhook/JAVA"
+  final-sql: ""
+
+logging:
+  level:
+    root: INFO
+    com.example.bfh: DEBUG
